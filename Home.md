@@ -15,10 +15,10 @@ There is an open-sourced Java project which was created as a part of the subject
 
 This section provides information about application structure, its use cases and uml class diagrams.
 
-Application's use case diagram:
+### Application's use case diagram:
 ![Class diagram](https://github.com/ysafonov/RandomNumberGenerator/blob/master/Diagrams/use-cases.jpg)
 
-Application's class diagram:
+### Application's class diagram:
 ![Class diagram](https://github.com/ysafonov/RandomNumberGenerator/blob/master/Diagrams/class-diagram-default.png)
 
 ## License
